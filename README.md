@@ -1,38 +1,45 @@
-# Sparsh K Enterprise - studio website (home page)
+# Sparsh K. Enterprises - studio website
 
-Static home page modelled on the reference site (soundchapelstudio.com), built with plain HTML, CSS and JavaScript. No build step: open `index.html` in a browser.
+Static site (8 pages) modelled on the reference site (soundchapelstudio.com), built with plain HTML, CSS and JavaScript. No build step: open `index.html` in a browser.
 
 ## Files
 
 - `index.html` - page structure and copy
 - `css/style.css` - all styles (colour tokens at the top under `:root`)
-- `js/main.js` - mobile menu, hero waveform, stat counters, testimonial slider
+- `js/main.js` - mobile menu, hero waveform, stat counters, highlights slider
 - `assets/images/` - put the client's photos, posters and logos here
 
-## What to replace for the client
+## Content sources
 
-1. **Logo** - the header uses a text logo. Replace it with the client's logo file once supplied.
-2. **Photos** - real photos from the client's Drive folder are in `assets/images/` (resized to 1000 to 1920 px wide). Each image is set inline with `style="background-image:url(assets/images/...)"` in `index.html`, so swapping one is a single edit. The hero background is `.hero-bg` in the CSS.
-3. **Posters** in "Known for" - swap `.art-1` to `.art-4` for real poster images and update the project titles.
-4. **Client logos** - replace the text in `.client-logo` with `<img>` tags.
-5. **Contact details** - email, phone and address in the contact section and footer.
-6. **Social links** - the `href="#"` values in the footer.
-7. **Stats and testimonials** - the numbers and quotes are copied from the reference site as placeholders. Replace them with the client's own figures and reviews.
+- Copy, project lists, founder details and phone number come from `Sparsh K Enterprise Portfolio.pdf` (in this folder).
+- Client row (Netflix, Amazon Prime, Doordarshan, YouTube, Zee, BOL) was supplied by the client; the "Also ..." line lists the other platforms named in the portfolio.
+- Showreel: https://vimeo.com/157687614 (embedded on About and Work).
+- Brand spelling follows the logo file ("Sparsh K. Enterprises"); the portfolio PDF writes "Sparsh K Enterprise".
+
+## Still to fill in
+
+1. **Email address and street address** - `hello@example.com` and "Studio address line 1, Andheri West, Mumbai" in every footer and on the contact page.
+2. **Social links** - the `href="#"` values for Facebook, YouTube and LinkedIn (Instagram is live).
+3. **Poster images** - "Known for" on the home page has one real poster (Motu Patlu); the other three use typographic placeholders (`.art-text`). Drop a 3:4 image into `assets/images/` and set it as the `background-image` to replace one.
+4. **Client logos** - `.client-logo` entries are text; swap for `<img>` tags if the client supplies logo files.
+5. **Form endpoint** - see Forms below.
+6. **Map** - the contact page map points at Andheri West; update the query once the address is known.
 
 ## Sections (same order as the reference)
 
-Header, hero with photo strip, Known for, About intro, Stats, Why choose us, Services, Trusted by clients, Our studios (Studio 1 and 2), Gear, Testimonials, Contact CTA, Footer.
+Header, hero with photo strip, Known for, About intro, Stats, Why choose us, Services, Trusted by clients, Our studios (Studio 1 and 2), Gear, Highlights slider (replaces the reference site's testimonials, since no client reviews were supplied), Contact CTA, Footer.
 
 ## Pages
 
 - `index.html` - Home
 - `about.html` - About (story, values, team, clients, stats)
-- `services.html` - Services (index of 6, detail sections, how we work)
+- `services.html` - Services (index of 6, nine detail sections, how we work)
+- `work.html` - Our work: showreel, client row, project list by platform from the portfolio PDF
 - `gallery.html` - Gallery with category filters and lightbox
 - `contact.html` - Contact form, details, map, FAQ
 - `studio-1.html`, `studio-2.html` - Studio pages with specs, gear, photos and booking form
 
-Inner pages load `css/pages.css` and `js/pages.js` in addition to the shared files. The header and footer are repeated in every file, so a nav change must be made in all seven pages.
+Inner pages load `css/pages.css` and `js/pages.js` in addition to the shared files. The header and footer are repeated in every file, so a nav change must be made in all eight pages.
 
 ## Forms
 

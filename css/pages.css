@@ -184,3 +184,24 @@
   .callouts, .team-grid, .service-index, .steps, .gallery-grid, .studio-strip, .form-row, .spec-grid, .gear-list { grid-template-columns: 1fr; }
   .lightbox-prev, .lightbox-next { display: none; }
 }
+
+/* Showreel */
+.showreel-section { background: var(--light); }
+.showreel { position: relative; aspect-ratio: 16/9; max-width: 960px; margin: 0 auto; border-radius: var(--radius-lg); overflow: hidden; background: var(--ink); box-shadow: var(--shadow); }
+.showreel iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Work page */
+.work-grid { columns: 2; column-gap: 24px; }
+.work-card { display: inline-block; width: 100%; box-sizing: border-box; margin-bottom: 24px; break-inside: avoid; background: var(--light); border-radius: var(--radius); padding: 28px; scroll-margin-top: 110px; }
+.work-card .tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); background: rgba(4,107,210,.1); padding: 4px 10px; border-radius: 999px; }
+.work-card h3 { margin-top: 12px; font-size: 20px; }
+.work-card ul { margin-top: 16px; list-style: none; padding: 0; display: grid; gap: 10px; }
+.work-card li { position: relative; padding-left: 16px; font-size: 15px; line-height: 1.5; }
+.work-card li::before { content: ""; position: absolute; left: 0; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+.work-card li small { display: block; color: var(--muted); font-size: 13px; }
+.work-card li a { color: var(--blue); font-weight: 600; }
+.work-card li a:hover { text-decoration: underline; }
+.work-note { margin-top: 16px; font-size: 14px; color: var(--muted); font-style: italic; }
+@media (max-width: 860px) {
+  .work-grid { columns: 1; }
+}
