@@ -367,3 +367,16 @@ address { font-style: normal; font-size: 15px; line-height: 1.8; }
 .highlight .tag { display: inline-block; align-self: flex-start; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--blue); background: rgba(4,107,210,.1); padding: 4px 10px; border-radius: 999px; }
 .highlight h3 { margin-top: 14px; font-size: 19px; color: var(--navy); }
 .highlight footer { margin-top: 20px; }
+
+/* Client logo images */
+.client-logos { align-items: center; }
+.client-logos li { display: flex; align-items: center; }
+.client-logos img { height: 48px; width: auto; max-width: 170px; object-fit: contain; display: block; }
+.client-logos.secondary { margin-top: 40px; gap: 28px 44px; }
+.client-logos.secondary img { height: 30px; max-width: 130px; }
+.client-logos.secondary .client-logo { font-size: 17px; }
+@media (max-width: 560px) {
+  .client-logos { gap: 24px 32px; }
+  .client-logos img { height: 34px; max-width: 130px; }
+  .client-logos.secondary img { height: 24px; max-width: 100px; }
+}

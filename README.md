@@ -21,7 +21,7 @@ Static site (8 pages) modelled on the reference site (soundchapelstudio.com), bu
 1. **Email address and street address** - `hello@example.com` and "Studio address line 1, Andheri West, Mumbai" in every footer and on the contact page.
 2. **Social links** - the `href="#"` values for Facebook, YouTube and LinkedIn (Instagram is live).
 3. **Poster images** - "Known for" on the home page has one real poster (Motu Patlu); the other three use typographic placeholders (`.art-text`). Drop a 3:4 image into `assets/images/` and set it as the `background-image` to replace one.
-4. **Client logos** - `.client-logo` entries are text; swap for `<img>` tags if the client supplies logo files.
+4. **Client logos** - `assets/images/logos/` holds logo files fetched from Wikimedia Commons (official marks as published there). ALT Balaji and WoW Kidz are still text. Confirm with the client that they have permission to show each partner's logo, and swap any file for one the client supplies.
 5. **Form endpoint** - see Forms below.
 6. **Map** - the contact page map points at Andheri West; update the query once the address is known.
 
